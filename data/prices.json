@@ -1,76 +1,106 @@
 {
-  "last_checked": 1796308476,
+  "last_checked": 1796389594,
   "items": {
-    "amazon:B0819S12QN": {
+    "amazon:B0819RJD2D": {
       "title": "Crocs",
-      "price": 2996,
-      "url": "https://www.amazon.in/dp/B0819S12QN",
+      "price": 2696,
+      "url": "https://www.amazon.in/dp/B0819RJD2D",
       "source": "amazon"
     },
     "amazon:B0819RMYQR": {
       "title": "Crocs",
-      "price": 2698,
+      "price": 2696,
       "url": "https://www.amazon.in/dp/B0819RMYQR",
-      "source": "amazon"
-    },
-    "amazon:B0819RJD2D": {
-      "title": "Crocs",
-      "price": 3596,
-      "url": "https://www.amazon.in/dp/B0819RJD2D",
-      "source": "amazon"
-    },
-    "amazon:B0819RSPFY": {
-      "title": "Crocs",
-      "price": 1749,
-      "url": "https://www.amazon.in/dp/B0819RSPFY",
       "source": "amazon"
     },
     "amazon:B0B4SFM89N": {
       "title": "Crocs",
-      "price": 3300,
+      "price": 2747,
       "url": "https://www.amazon.in/dp/B0B4SFM89N",
+      "source": "amazon"
+    },
+    "amazon:B0819RC5HR": {
+      "title": "Crocs",
+      "price": 2996,
+      "url": "https://www.amazon.in/dp/B0819RC5HR",
+      "source": "amazon"
+    },
+    "amazon:B09625F7F9": {
+      "title": "Crocs",
+      "price": 4497,
+      "url": "https://www.amazon.in/dp/B09625F7F9",
+      "source": "amazon"
+    },
+    "amazon:B0819RSPFY": {
+      "title": "Crocs",
+      "price": 1746,
+      "url": "https://www.amazon.in/dp/B0819RSPFY",
       "source": "amazon"
     },
     "amazon:B0G26R5KTN": {
       "title": "Crocs",
-      "price": 3597,
+      "price": 2697,
       "url": "https://www.amazon.in/dp/B0G26R5KTN",
+      "source": "amazon"
+    },
+    "amazon:B0C8CTCSMZ": {
+      "title": "Crocs",
+      "price": 2472,
+      "url": "https://www.amazon.in/dp/B0C8CTCSMZ",
       "source": "amazon"
     },
     "amazon:B0BQXHH459": {
       "title": "Crocs",
-      "price": 3596,
+      "price": 2996,
       "url": "https://www.amazon.in/dp/B0BQXHH459",
       "source": "amazon"
     },
-    "amazon:B0BSKJYXMZ": {
+    "amazon:B0B9C7HLGY": {
       "title": "Crocs",
-      "price": 3297,
-      "url": "https://www.amazon.in/dp/B0BSKJYXMZ",
+      "price": 4497,
+      "url": "https://www.amazon.in/dp/B0B9C7HLGY",
+      "source": "amazon"
+    },
+    "amazon:B0B4SDBY7L": {
+      "title": "Crocs",
+      "price": 4497,
+      "url": "https://www.amazon.in/dp/B0B4SDBY7L",
       "source": "amazon"
     },
     "amazon:B0GRW41TFM": {
       "title": "Crocs",
-      "price": 4947,
+      "price": 4497,
       "url": "https://www.amazon.in/dp/B0GRW41TFM",
       "source": "amazon"
     },
     "amazon:B0H1MKRT93": {
       "title": "Crocs",
-      "price": 3371,
+      "price": 2697,
       "url": "https://www.amazon.in/dp/B0H1MKRT93",
       "source": "amazon"
     },
-    "amazon:B0HPYJQ162": {
-      "title": "mens croc 6-10",
-      "price": 199,
-      "url": "https://www.amazon.in/dp/B0HPYJQ162",
+    "amazon:B0FLZ9QSGY": {
+      "title": "Crocs",
+      "price": 2398,
+      "url": "https://www.amazon.in/dp/B0FLZ9QSGY",
       "source": "amazon"
     },
     "amazon:B0C4HZQ52Z": {
       "title": "Crocs",
-      "price": 6995,
+      "price": 6994,
       "url": "https://www.amazon.in/dp/B0C4HZQ52Z",
+      "source": "amazon"
+    },
+    "amazon:B0C5K1SBMG": {
+      "title": "Crocs",
+      "price": 2247,
+      "url": "https://www.amazon.in/dp/B0C5K1SBMG",
+      "source": "amazon"
+    },
+    "amazon:B0B4SDSKFY": {
+      "title": "Crocs",
+      "price": 1997,
+      "url": "https://www.amazon.in/dp/B0B4SDSKFY",
       "source": "amazon"
     },
     "amazon:B09NM9YNPH": {
@@ -79,292 +109,238 @@
       "url": "https://www.amazon.in/dp/B09NM9YNPH",
       "source": "amazon"
     },
-    "amazon:B0C8CTCSMZ": {
-      "title": "Crocs",
-      "price": 3297,
-      "url": "https://www.amazon.in/dp/B0C8CTCSMZ",
-      "source": "amazon"
-    },
-    "amazon:B0B9C9CPDN": {
-      "title": "Crocs",
-      "price": 3999,
-      "url": "https://www.amazon.in/dp/B0B9C9CPDN",
-      "source": "amazon"
-    },
     "amazon:B0CNJ15L1D": {
       "title": "Crocs",
       "price": 7495,
       "url": "https://www.amazon.in/dp/B0CNJ15L1D",
       "source": "amazon"
     },
-    "amazon:B0819S62MV": {
+    "amazon:B0D2NT51QY": {
       "title": "Crocs",
-      "price": 3496,
-      "url": "https://www.amazon.in/dp/B0819S62MV",
+      "price": 1097,
+      "url": "https://www.amazon.in/dp/B0D2NT51QY",
       "source": "amazon"
     },
-    "amazon:B0F8J6G6HX": {
+    "amazon:B0G4G7YXPR": {
       "title": "Crocs",
-      "price": 4495,
-      "url": "https://www.amazon.in/dp/B0F8J6G6HX",
+      "price": 1797,
+      "url": "https://www.amazon.in/dp/B0G4G7YXPR",
       "source": "amazon"
     },
-    "amazon:B0BFNLTGPD": {
-      "title": "Crocs",
-      "price": 4196,
-      "url": "https://www.amazon.in/dp/B0BFNLTGPD",
-      "source": "amazon"
-    },
-    "amazon:B0DR3LZ7PM": {
-      "title": "Crocs",
-      "price": 5495,
-      "url": "https://www.amazon.in/dp/B0DR3LZ7PM",
-      "source": "amazon"
-    },
-    "amazon:B0BSKPBL4B": {
-      "title": "Crocs",
-      "price": 3297,
-      "url": "https://www.amazon.in/dp/B0BSKPBL4B",
-      "source": "amazon"
-    },
-    "amazon:B0FLZ9QSGY": {
-      "title": "Crocs",
-      "price": 2997,
-      "url": "https://www.amazon.in/dp/B0FLZ9QSGY",
-      "source": "amazon"
-    },
-    "flipkart:https://www.flipkart.com/crocs-echo-marbled-unisex-clogs/p/itm370e13c28c656": {
-      "title": "CROCS Unisex Echo Marbled Clogs Sandal ₹7,495 CROCS Unisex Bayaband Clogs Sandal ₹3,311 ₹5,995 44% off CROCS Unisex Baya",
-      "price": 7495,
-      "url": "https://www.flipkart.com/crocs-echo-marbled-unisex-clogs/p/itm370e13c28c656?pid=SNDH9J2SY3YNHBFA&lid=LSTSNDH9J2SY3YNHBFAVGRYAG&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_1&otracker=search&fm=organic&iid=en_yHgURW9orq9HdzzqYYTtCyg_uhW3UuTmGTzogfuUMKEWsCENj7zwSOL25r-ROXAXf_ylxc6iYKneEtNsjD-Rq56NFodRovQdvf-b40t3touquVekkfrxrJGXmiP-Z9uS&ppt=None&ppn=None&ssid=d68xj1qqvk0000001796308441410&qH=023f61b40dc02292&ov_redirect=true",
+    "flipkart:https://www.flipkart.com/crocs-bayaband-unisex-clogs/p/itm89b3b4fd37eec": {
+      "title": "CROCS Unisex Bayaband Clogs Sandal ₹2,157 ₹5,995 64% off Value 365 CROCS Unisex Bayaband Clogs Sandal ₹1,529 ₹5,495 72% ",
+      "price": 2157,
+      "url": "https://www.flipkart.com/crocs-bayaband-unisex-clogs/p/itm89b3b4fd37eec?pid=SNDGWT2B8MPVK4AJ&lid=LSTSNDGWT2B8MPVK4AJZ7XU1H&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_1&otracker=search&fm=organic&iid=en_IF9MsmxbmyW3SWQ9Fa8D8o0Ex8kbPhvmCqrGKjBHU17D2PYBAUIWH0u1ABwtxoQy4VVq34cwj7TFF2MEGDWiPPc7U9vkHZQFjMldNoonw4Mlcmd8Z4LVv1FmrI3zRCxE&ppt=None&ppn=None&ssid=hd3w7igp400000001796389558266&qH=023f61b40dc02292&ov_redirect=true",
       "source": "flipkart"
     },
     "flipkart:https://www.flipkart.com/crocs-bayaband-unisex-clogs/p/itm9b535a5307c50": {
-      "title": "CROCS Unisex Echo Marbled Clogs Sandal ₹7,495 CROCS Unisex Bayaband Clogs Sandal ₹3,311 ₹5,995 44% off CROCS Unisex Baya",
-      "price": 7495,
-      "url": "https://www.flipkart.com/crocs-bayaband-unisex-clogs/p/itm9b535a5307c50?pid=SNDFTHPHJCYAZK8D&lid=LSTSNDFTHPHJCYAZK8D3FVDFO&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_2&otracker=search&fm=organic&iid=en_yHgURW9orq9HdzzqYYTtCyg_uhW3UuTmGTzogfuUMKGo5fX-pE6RNOLwxJksdgf04JkwG2KAjEtpehbQ6VST7-Xlo3QZGdhMdo1TiaadqFTcpUBNLtliHiWMEhfN_UyI&ppt=None&ppn=None&ssid=d68xj1qqvk0000001796308441410&qH=023f61b40dc02292&ov_redirect=true",
+      "title": "CROCS Unisex Bayaband Clogs Sandal ₹2,157 ₹5,995 64% off Value 365 CROCS Unisex Bayaband Clogs Sandal ₹1,529 ₹5,495 72% ",
+      "price": 2157,
+      "url": "https://www.flipkart.com/crocs-bayaband-unisex-clogs/p/itm9b535a5307c50?pid=SNDFTHPHJCYAZK8D&lid=LSTSNDFTHPHJCYAZK8DVRKZLG&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_2&otracker=search&fm=organic&iid=en_IF9MsmxbmyW3SWQ9Fa8D8o0Ex8kbPhvmCqrGKjBHU15mpp8JCJPC3ufDoXKp7RPC5QkrbWuAC2CJ5RcYVZ5LbA6j8vxX0XsZXDWA_bKdCg0lcmd8Z4LVv1FmrI3zRCxE&ppt=None&ppn=None&ssid=hd3w7igp400000001796389558266&qH=023f61b40dc02292&ov_redirect=true",
       "source": "flipkart"
     },
     "flipkart:https://www.flipkart.com/crocs-bayaband-unisex-clogs/p/itme8228dc00d06e": {
-      "title": "CROCS Unisex Echo Marbled Clogs Sandal ₹7,495 CROCS Unisex Bayaband Clogs Sandal ₹3,311 ₹5,995 44% off CROCS Unisex Baya",
-      "price": 7495,
-      "url": "https://www.flipkart.com/crocs-bayaband-unisex-clogs/p/itme8228dc00d06e?pid=SNDFTHPFYPYXSKFW&lid=LSTSNDFTHPFYPYXSKFWZIMVAE&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_3&otracker=search&fm=organic&iid=b09dfea7-0767-46a8-a774-56d475fc0137.SNDFTHPFYPYXSKFW.SEARCH&ppt=None&ppn=None&ssid=d68xj1qqvk0000001796308441410&qH=023f61b40dc02292&ov_redirect=true",
+      "title": "CROCS Unisex Bayaband Clogs Sandal ₹2,157 ₹5,995 64% off Value 365 CROCS Unisex Bayaband Clogs Sandal ₹1,529 ₹5,495 72% ",
+      "price": 2157,
+      "url": "https://www.flipkart.com/crocs-bayaband-unisex-clogs/p/itme8228dc00d06e?pid=SNDFTHPFYPYXSKFW&lid=LSTSNDFTHPFYPYXSKFWZIMVAE&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_3&otracker=search&fm=organic&iid=4afa0aba-da45-43be-a629-fd5e555a0e61.SNDFTHPFYPYXSKFW.SEARCH&ppt=None&ppn=None&ssid=hd3w7igp400000001796389558266&qH=023f61b40dc02292&ov_redirect=true",
+      "source": "flipkart"
+    },
+    "flipkart:https://www.flipkart.com/crocs-unisex-bayaband-slides/p/itm59df59a3f9220": {
+      "title": "CROCS Unisex Bayaband Clogs Sandal ₹2,157 ₹5,995 64% off Value 365 CROCS Unisex Bayaband Clogs Sandal ₹1,529 ₹5,495 72% ",
+      "price": 2157,
+      "url": "https://www.flipkart.com/crocs-unisex-bayaband-slides/p/itm59df59a3f9220?pid=SFFF3K7D3VWQGUK5&lid=LSTSFFF3K7D3VWQGUK5CPSYRP&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_4&otracker=search&fm=organic&iid=4afa0aba-da45-43be-a629-fd5e555a0e61.SFFF3K7D3VWQGUK5.SEARCH&ppt=None&ppn=None&ssid=hd3w7igp400000001796389558266&qH=023f61b40dc02292&ov_redirect=true",
+      "source": "flipkart"
+    },
+    "flipkart:https://www.flipkart.com/crocs-boys-girls-sling-back-clogs/p/itm54e6b2b5b7dd2": {
+      "title": "CROCS Sling Back Clogs For Boys & Girls ₹1,347 ₹3,995 66% off Hot Deal CROCS Men Clogs Sandal ₹1,817 ₹2,447 25% off CROC",
+      "price": 1347,
+      "url": "https://www.flipkart.com/crocs-boys-girls-sling-back-clogs/p/itm54e6b2b5b7dd2?pid=KSAG976GGS5QD8UJ&lid=LSTKSAG976GGS5QD8UJC5BJ9Q&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_5&otracker=search&fm=organic&iid=en_IF9MsmxbmyW3SWQ9Fa8D8o0Ex8kbPhvmCqrGKjBHU16sMbat0FfeJTJkYLHFMjg-6wrnJPAmhH4r07DkvjWox01AnMQJnf-bgrjmoxaJSXrlYM2W65PHAzT7CxPoenja&ppt=None&ppn=None&ssid=hd3w7igp400000001796389558266&qH=023f61b40dc02292&ov_redirect=true",
+      "source": "flipkart"
+    },
+    "flipkart:https://www.flipkart.com/crocs-men-clogs/p/itm92976aaeef736": {
+      "title": "CROCS Sling Back Clogs For Boys & Girls ₹1,347 ₹3,995 66% off Hot Deal CROCS Men Clogs Sandal ₹1,817 ₹2,447 25% off CROC",
+      "price": 1347,
+      "url": "https://www.flipkart.com/crocs-men-clogs/p/itm92976aaeef736?pid=SNDH9JFSDDDR23PV&lid=LSTSNDH9JFSDDDR23PVXRJ8DK&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_6&otracker=search&fm=organic&iid=en_IF9MsmxbmyW3SWQ9Fa8D8o0Ex8kbPhvmCqrGKjBHU16U_8LGnr1RPYU80otNPwj4eJtFNP-NdwGW020_aJL9Rf24F_u4y5A7vYZnN6_HD-3lYM2W65PHAzT7CxPoenja&ppt=None&ppn=None&ssid=hd3w7igp400000001796389558266&qH=023f61b40dc02292&ov_redirect=true",
       "source": "flipkart"
     },
     "flipkart:https://www.flipkart.com/crocs-unisex-essentials-slides/p/itm5ebe81393ebaa": {
-      "title": "CROCS Unisex Echo Marbled Clogs Sandal ₹7,495 CROCS Unisex Bayaband Clogs Sandal ₹3,311 ₹5,995 44% off CROCS Unisex Baya",
-      "price": 7495,
-      "url": "https://www.flipkart.com/crocs-unisex-essentials-slides/p/itm5ebe81393ebaa?pid=SFFGYPUGGG4SKJEN&lid=LSTSFFGYPUGGG4SKJENR2EQ4R&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_4&otracker=search&fm=organic&iid=b09dfea7-0767-46a8-a774-56d475fc0137.SFFGYPUGGG4SKJEN.SEARCH&ppt=None&ppn=None&ssid=d68xj1qqvk0000001796308441410&qH=023f61b40dc02292&ov_redirect=true",
-      "source": "flipkart"
-    },
-    "flipkart:https://www.flipkart.com/crocs-classic-crafted-unisex-clogs/p/itm4c057376ee878": {
-      "title": "CROCS Unisex Classic Crafted Clogs Sandal ₹5,495 CROCS Unisex Mellow Recovery Clogs Sandal ₹3,132 ₹5,995 47% off CROCS B",
-      "price": 5495,
-      "url": "https://www.flipkart.com/crocs-classic-crafted-unisex-clogs/p/itm4c057376ee878?pid=SNDHDEYVYRGKDREX&lid=LSTSNDHDEYVYRGKDREXWC5DLQ&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_5&otracker=search&fm=organic&iid=en_yHgURW9orq9HdzzqYYTtCyg_uhW3UuTmGTzogfuUMKFXhlaX2B4vRg33M7Od_VDFweDtBQlGwP7OSehw0aCDBmYWlHBsIzwe20nn9Mxr600l_5aEgdH_sGu21t-ylga2&ppt=None&ppn=None&ssid=d68xj1qqvk0000001796308441410&qH=023f61b40dc02292&ov_redirect=true",
-      "source": "flipkart"
-    },
-    "flipkart:https://www.flipkart.com/crocs-mellow-recovery-unisex-clogs/p/itm0fc954aa65ae6": {
-      "title": "CROCS Unisex Classic Crafted Clogs Sandal ₹5,495 CROCS Unisex Mellow Recovery Clogs Sandal ₹3,132 ₹5,995 47% off CROCS B",
-      "price": 5495,
-      "url": "https://www.flipkart.com/crocs-mellow-recovery-unisex-clogs/p/itm0fc954aa65ae6?pid=SNDGYESQTSDEM3QM&lid=LSTSNDGYESQTSDEM3QMFJHBPA&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_6&otracker=search&fm=organic&iid=en_yHgURW9orq9HdzzqYYTtCyg_uhW3UuTmGTzogfuUMKFwx93MpugUqicm4tg6CO0w_34Q-4kjt0_0mRAuUFAqs17In-AcMETP0DW9M7rRU9Il_5aEgdH_sGu21t-ylga2&ppt=None&ppn=None&ssid=d68xj1qqvk0000001796308441410&qH=023f61b40dc02292&ov_redirect=true",
-      "source": "flipkart"
-    },
-    "flipkart:https://www.flipkart.com/crocs-unisex-bayaband-slides/p/itm29a3f59e9267e": {
-      "title": "CROCS Unisex Classic Crafted Clogs Sandal ₹5,495 CROCS Unisex Mellow Recovery Clogs Sandal ₹3,132 ₹5,995 47% off CROCS B",
-      "price": 5495,
-      "url": "https://www.flipkart.com/crocs-unisex-bayaband-slides/p/itm29a3f59e9267e?pid=SFFF3K7DJEADTNDV&lid=LSTSFFF3K7DJEADTNDVKOB5A9&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_7&otracker=search&fm=organic&iid=b09dfea7-0767-46a8-a774-56d475fc0137.SFFF3K7DJEADTNDV.SEARCH&ppt=None&ppn=None&ssid=d68xj1qqvk0000001796308441410&qH=023f61b40dc02292&ov_redirect=true",
+      "title": "CROCS Sling Back Clogs For Boys & Girls ₹1,347 ₹3,995 66% off Hot Deal CROCS Men Clogs Sandal ₹1,817 ₹2,447 25% off CROC",
+      "price": 1347,
+      "url": "https://www.flipkart.com/crocs-unisex-essentials-slides/p/itm5ebe81393ebaa?pid=SFFGYPUGGG4SKJEN&lid=LSTSFFGYPUGGG4SKJENR2EQ4R&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_7&otracker=search&fm=organic&iid=4afa0aba-da45-43be-a629-fd5e555a0e61.SFFGYPUGGG4SKJEN.SEARCH&ppt=None&ppn=None&ssid=hd3w7igp400000001796389558266&qH=023f61b40dc02292&ov_redirect=true",
       "source": "flipkart"
     },
     "flipkart:https://www.flipkart.com/crocs-unisex-bayaband-slides/p/itmb3796caa170d6": {
-      "title": "CROCS Unisex Classic Crafted Clogs Sandal ₹5,495 CROCS Unisex Mellow Recovery Clogs Sandal ₹3,132 ₹5,995 47% off CROCS B",
-      "price": 5495,
-      "url": "https://www.flipkart.com/crocs-unisex-bayaband-slides/p/itmb3796caa170d6?pid=SFFF3K7DVEKYKQJ7&lid=LSTSFFF3K7DVEKYKQJ7LOYZYT&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_8&otracker=search&fm=organic&iid=b09dfea7-0767-46a8-a774-56d475fc0137.SFFF3K7DVEKYKQJ7.SEARCH&ppt=None&ppn=None&ssid=d68xj1qqvk0000001796308441410&qH=023f61b40dc02292&ov_redirect=true",
-      "source": "flipkart"
-    },
-    "flipkart:https://www.flipkart.com/crocs-unisex-clogs/p/itmf3fe026126fb4": {
-      "title": "CROCS Unisex Clogs Sandal ₹2,759 ₹3,497 21% off Value 365 CROCS Unisex Clogs Sandal ₹2,547 ₹4,995 49% off Value 365 CROC",
-      "price": 2759,
-      "url": "https://www.flipkart.com/crocs-unisex-clogs/p/itmf3fe026126fb4?pid=SNDH9JFSAGRA3FUY&lid=LSTSNDH9JFSAGRA3FUYKKEGT3&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_9&otracker=search&fm=organic&iid=b09dfea7-0767-46a8-a774-56d475fc0137.SNDH9JFSAGRA3FUY.SEARCH&ppt=None&ppn=None&ssid=d68xj1qqvk0000001796308441410&qH=023f61b40dc02292&ov_redirect=true",
-      "source": "flipkart"
-    },
-    "flipkart:https://www.flipkart.com/crocs-unisex-clogs/p/itmc600274a00c2a": {
-      "title": "CROCS Unisex Clogs Sandal ₹2,759 ₹3,497 21% off Value 365 CROCS Unisex Clogs Sandal ₹2,547 ₹4,995 49% off Value 365 CROC",
-      "price": 2759,
-      "url": "https://www.flipkart.com/crocs-unisex-clogs/p/itmc600274a00c2a?pid=SNDHHESEJYHHEJVN&lid=LSTSNDHHESEJYHHEJVNDJNZNC&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_10&otracker=search&fm=organic&iid=b09dfea7-0767-46a8-a774-56d475fc0137.SNDHHESEJYHHEJVN.SEARCH&ppt=None&ppn=None&ssid=d68xj1qqvk0000001796308441410&qH=023f61b40dc02292&ov_redirect=true",
-      "source": "flipkart"
-    },
-    "flipkart:https://www.flipkart.com/crocs-classic-crush-unisex-casual/p/itm3a6747dbced51": {
-      "title": "CROCS Unisex Clogs Sandal ₹2,759 ₹3,497 21% off Value 365 CROCS Unisex Clogs Sandal ₹2,547 ₹4,995 49% off Value 365 CROC",
-      "price": 2759,
-      "url": "https://www.flipkart.com/crocs-classic-crush-unisex-casual/p/itm3a6747dbced51?pid=SNDGGSJHVJKTJUGB&lid=LSTSNDGGSJHVJKTJUGBHTCVSP&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_11&otracker=search&fm=organic&iid=en_yHgURW9orq9HdzzqYYTtCyg_uhW3UuTmGTzogfuUMKGAKHkGOjYFXbdC320M7uWTnaJ_G_ZfcW-zJPiHv8aFo8IggSN45SLHNxa2UwvEqfMl_5aEgdH_sGu21t-ylga2&ppt=None&ppn=None&ssid=d68xj1qqvk0000001796308441410&qH=023f61b40dc02292&ov_redirect=true",
-      "source": "flipkart"
-    },
-    "flipkart:https://www.flipkart.com/crocs-classic-platform-women-clogs/p/itm449902b78113e": {
-      "title": "CROCS Unisex Clogs Sandal ₹2,759 ₹3,497 21% off Value 365 CROCS Unisex Clogs Sandal ₹2,547 ₹4,995 49% off Value 365 CROC",
-      "price": 2759,
-      "url": "https://www.flipkart.com/crocs-classic-platform-women-clogs/p/itm449902b78113e?pid=SNDGCPVHA9HMXDAF&lid=LSTSNDGCPVHA9HMXDAFVQQOUK&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_12&otracker=search&fm=organic&iid=en_yHgURW9orq9HdzzqYYTtCyg_uhW3UuTmGTzogfuUMKFCm2LjMHaWF5pLxnOc9_S3-guy_thAC9VarH50BBgkyenOk07Jl5kWeuBhZMSX14kl_5aEgdH_sGu21t-ylga2&ppt=None&ppn=None&ssid=d68xj1qqvk0000001796308441410&qH=023f61b40dc02292&ov_redirect=true",
-      "source": "flipkart"
-    },
-    "flipkart:https://www.flipkart.com/crocs-unisex-bayaband-slide-slides/p/itm59df59a3f9220": {
-      "title": "CROCS Bayaband Slide Unisex Slides ₹1,389 ₹3,495 60% off Only 4 left CROCS Men Bayaband Clogs Sandal ₹3,299 ₹5,995 44% o",
-      "price": 1389,
-      "url": "https://www.flipkart.com/crocs-unisex-bayaband-slide-slides/p/itm59df59a3f9220?pid=SFFF3K7DDRUFDENH&lid=LSTSFFF3K7DDRUFDENHSHTII0&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_13&otracker=search&fm=organic&iid=b09dfea7-0767-46a8-a774-56d475fc0137.SFFF3K7DDRUFDENH.SEARCH&ppt=None&ppn=None&ssid=d68xj1qqvk0000001796308441410&qH=023f61b40dc02292&ov_redirect=true",
-      "source": "flipkart"
-    },
-    "flipkart:https://www.flipkart.com/crocs-bayaband-men-clogs/p/itm58d26a635d08c": {
-      "title": "CROCS Bayaband Slide Unisex Slides ₹1,389 ₹3,495 60% off Only 4 left CROCS Men Bayaband Clogs Sandal ₹3,299 ₹5,995 44% o",
-      "price": 1389,
-      "url": "https://www.flipkart.com/crocs-bayaband-men-clogs/p/itm58d26a635d08c?pid=SNDFYEZSE6GQDM64&lid=LSTSNDFYEZSE6GQDM64BO2CWV&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_14&otracker=search&fm=organic&iid=b09dfea7-0767-46a8-a774-56d475fc0137.SNDFYEZSE6GQDM64.SEARCH&ppt=None&ppn=None&ssid=d68xj1qqvk0000001796308441410&qH=023f61b40dc02292&ov_redirect=true",
-      "source": "flipkart"
-    },
-    "flipkart:https://www.flipkart.com/crocs-bayaband-unisex-clogs/p/itm89b3b4fd37eec": {
-      "title": "CROCS Bayaband Slide Unisex Slides ₹1,389 ₹3,495 60% off Only 4 left CROCS Men Bayaband Clogs Sandal ₹3,299 ₹5,995 44% o",
-      "price": 1389,
-      "url": "https://www.flipkart.com/crocs-bayaband-unisex-clogs/p/itm89b3b4fd37eec?pid=SNDGWT2BEQQSXYGY&lid=LSTSNDGWT2BEQQSXYGYTZXIIY&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_15&otracker=search&fm=organic&iid=b09dfea7-0767-46a8-a774-56d475fc0137.SNDGWT2BEQQSXYGY.SEARCH&ppt=None&ppn=None&ssid=d68xj1qqvk0000001796308441410&qH=023f61b40dc02292&ov_redirect=true",
+      "title": "CROCS Sling Back Clogs For Boys & Girls ₹1,347 ₹3,995 66% off Hot Deal CROCS Men Clogs Sandal ₹1,817 ₹2,447 25% off CROC",
+      "price": 1347,
+      "url": "https://www.flipkart.com/crocs-unisex-bayaband-slides/p/itmb3796caa170d6?pid=SFFF3K7DVEKYKQJ7&lid=LSTSFFF3K7DVEKYKQJ7LOYZYT&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_8&otracker=search&fm=organic&iid=4afa0aba-da45-43be-a629-fd5e555a0e61.SFFF3K7DVEKYKQJ7.SEARCH&ppt=None&ppn=None&ssid=hd3w7igp400000001796389558266&qH=023f61b40dc02292&ov_redirect=true",
       "source": "flipkart"
     },
     "flipkart:https://www.flipkart.com/crocs-classic-crush-unisex-casual/p/itm1443c1fa8ae4e": {
-      "title": "CROCS Bayaband Slide Unisex Slides ₹1,389 ₹3,495 60% off Only 4 left CROCS Men Bayaband Clogs Sandal ₹3,299 ₹5,995 44% o",
-      "price": 1389,
-      "url": "https://www.flipkart.com/crocs-classic-crush-unisex-casual/p/itm1443c1fa8ae4e?pid=SNDGGSJH63MNEMHT&lid=LSTSNDGGSJH63MNEMHTUX0LYA&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_16&otracker=search&fm=organic&iid=b09dfea7-0767-46a8-a774-56d475fc0137.SNDGGSJH63MNEMHT.SEARCH&ppt=None&ppn=None&ssid=d68xj1qqvk0000001796308441410&qH=023f61b40dc02292&ov_redirect=true",
+      "title": "CROCS Unisex Classic Crush Casual Sandal ₹3,084 ₹6,495 52% off Lowest price in the year CROCS Bayaband Slide Unisex Slid",
+      "price": 3084,
+      "url": "https://www.flipkart.com/crocs-classic-crush-unisex-casual/p/itm1443c1fa8ae4e?pid=SNDGGSJHXVAB6DKJ&lid=LSTSNDGGSJHXVAB6DKJMEB7WJ&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_9&otracker=search&fm=organic&iid=4afa0aba-da45-43be-a629-fd5e555a0e61.SNDGGSJHXVAB6DKJ.SEARCH&ppt=None&ppn=None&ssid=hd3w7igp400000001796389558266&qH=023f61b40dc02292&ov_redirect=true",
       "source": "flipkart"
     },
-    "flipkart:https://www.flipkart.com/crocs-echo-unisex-clogs/p/itmd50be9ed94df2": {
-      "title": "CROCS Unisex Echo Clogs Sandal ₹6,995 CROCS Unisex Bayaband Clogs Sandal ₹3,311 ₹5,995 44% off CROCS Unisex Offroad Spor",
-      "price": 6995,
-      "url": "https://www.flipkart.com/crocs-echo-unisex-clogs/p/itmd50be9ed94df2?pid=SNDHFHU3EAG625JW&lid=LSTSNDHFHU3EAG625JWLM8GIM&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_17&otracker=search&fm=organic&iid=en_yHgURW9orq9HdzzqYYTtCyg_uhW3UuTmGTzogfuUMKFNFYTw8GvqUvIh3C7XqZRYRqjs1Wawqe8yHyE0rudZke-sLY-r_IvOJRkQDoT6ROcl_5aEgdH_sGu21t-ylga2&ppt=None&ppn=None&ssid=d68xj1qqvk0000001796308441410&qH=023f61b40dc02292&ov_redirect=true",
+    "flipkart:https://www.flipkart.com/crocs-unisex-bayaband-slide-slides/p/itm59df59a3f9220": {
+      "title": "CROCS Unisex Classic Crush Casual Sandal ₹3,084 ₹6,495 52% off Lowest price in the year CROCS Bayaband Slide Unisex Slid",
+      "price": 3084,
+      "url": "https://www.flipkart.com/crocs-unisex-bayaband-slide-slides/p/itm59df59a3f9220?pid=SFFF3K7DQFDZZZC9&lid=LSTSFFF3K7DQFDZZZC9SNIRKE&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_10&otracker=search&fm=organic&iid=4afa0aba-da45-43be-a629-fd5e555a0e61.SFFF3K7DQFDZZZC9.SEARCH&ppt=None&ppn=None&ssid=hd3w7igp400000001796389558266&qH=023f61b40dc02292&ov_redirect=true",
       "source": "flipkart"
     },
-    "flipkart:https://www.flipkart.com/crocs-bayaband-unisex-clogs/p/itma35d4c76898d8": {
-      "title": "CROCS Unisex Echo Clogs Sandal ₹6,995 CROCS Unisex Bayaband Clogs Sandal ₹3,311 ₹5,995 44% off CROCS Unisex Offroad Spor",
-      "price": 6995,
-      "url": "https://www.flipkart.com/crocs-bayaband-unisex-clogs/p/itma35d4c76898d8?pid=SNDFTHZQVEBRFKTX&lid=LSTSNDFTHZQVEBRFKTXZ0OMOC&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_18&otracker=search&fm=organic&iid=en_yHgURW9orq9HdzzqYYTtCyg_uhW3UuTmGTzogfuUMKHo7UoTu4sYDtM5DK99VS7qP8yWYpAkzd1BMqXShWgEFrTZ7xO8Kv8tAaVwlKVFBbEl_5aEgdH_sGu21t-ylga2&ppt=None&ppn=None&ssid=d68xj1qqvk0000001796308441410&qH=023f61b40dc02292&ov_redirect=true",
+    "flipkart:https://www.flipkart.com/crocs-boys-girls-sling-back-clogs/p/itm3aa8cf29a1802": {
+      "title": "CROCS Unisex Classic Crush Casual Sandal ₹3,084 ₹6,495 52% off Lowest price in the year CROCS Bayaband Slide Unisex Slid",
+      "price": 3084,
+      "url": "https://www.flipkart.com/crocs-boys-girls-sling-back-clogs/p/itm3aa8cf29a1802?pid=KSAGA9RZJ4YJJECY&lid=LSTKSAGA9RZJ4YJJECY2PLHWW&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_12&otracker=search&fm=organic&iid=en_IF9MsmxbmyW3SWQ9Fa8D8o0Ex8kbPhvmCqrGKjBHU150BAGmhsuWcwHP9evPXSMU0ihGp2dxmbH0XUqVT2sqBcfR_hdo6VFrASe9UPJc_47lYM2W65PHAzT7CxPoenja&ppt=None&ppn=None&ssid=hd3w7igp400000001796389558266&qH=023f61b40dc02292&ov_redirect=true",
       "source": "flipkart"
     },
-    "flipkart:https://www.flipkart.com/crocs-offroad-sport-clog-unisex-clogs/p/itm935f2fd2be9cd": {
-      "title": "CROCS Unisex Echo Clogs Sandal ₹6,995 CROCS Unisex Bayaband Clogs Sandal ₹3,311 ₹5,995 44% off CROCS Unisex Offroad Spor",
-      "price": 6995,
-      "url": "https://www.flipkart.com/crocs-offroad-sport-clog-unisex-clogs/p/itm935f2fd2be9cd?pid=SNDFTHPZA6YHZBF7&lid=LSTSNDFTHPZA6YHZBF7FKDXWX&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_19&otracker=search&fm=organic&iid=b09dfea7-0767-46a8-a774-56d475fc0137.SNDFTHPZA6YHZBF7.SEARCH&ppt=None&ppn=None&ssid=d68xj1qqvk0000001796308441410&qH=023f61b40dc02292&ov_redirect=true",
-      "source": "flipkart"
-    },
-    "flipkart:https://www.flipkart.com/crocs-unisex-flip-flops/p/itme56f8f9f5d3c4": {
-      "title": "CROCS Unisex Echo Clogs Sandal ₹6,995 CROCS Unisex Bayaband Clogs Sandal ₹3,311 ₹5,995 44% off CROCS Unisex Offroad Spor",
-      "price": 6995,
-      "url": "https://www.flipkart.com/crocs-unisex-flip-flops/p/itme56f8f9f5d3c4?pid=SFFHGAB5XMR8HT7D&lid=LSTSFFHGAB5XMR8HT7DAC3GKC&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_20&otracker=search&fm=organic&iid=b09dfea7-0767-46a8-a774-56d475fc0137.SFFHGAB5XMR8HT7D.SEARCH&ppt=None&ppn=None&ssid=d68xj1qqvk0000001796308441410&qH=023f61b40dc02292&ov_redirect=true",
-      "source": "flipkart"
-    },
-    "flipkart:https://www.flipkart.com/crocs-bayaband-unisex-clogs/p/itm35f53571f7e59": {
-      "title": "CROCS Unisex Bayaband Clogs Sandal ₹3,311 ₹5,995 44% off CROCS Unisex Bayaband Clogs Sandal ₹3,311 ₹5,995 44% off CROCS ",
-      "price": 3311,
-      "url": "https://www.flipkart.com/crocs-bayaband-unisex-clogs/p/itm35f53571f7e59?pid=SNDFYEZSG5BKSR6U&lid=LSTSNDFYEZSG5BKSR6U2ZQQTG&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_21&otracker=search&fm=organic&iid=en_yHgURW9orq9HdzzqYYTtCyg_uhW3UuTmGTzogfuUMKFfGNf9M990sQXwyBbedQ9zvLArHGScznz94PY0kWH67GqREXAmuEHtjIJIZUoW54Yl_5aEgdH_sGu21t-ylga2&ppt=None&ppn=None&ssid=d68xj1qqvk0000001796308441410&qH=023f61b40dc02292&ov_redirect=true",
-      "source": "flipkart"
-    },
-    "flipkart:https://www.flipkart.com/crocs-bayaband-unisex-clogs/p/itm58d26a635d08c": {
-      "title": "CROCS Unisex Bayaband Clogs Sandal ₹3,311 ₹5,995 44% off CROCS Unisex Bayaband Clogs Sandal ₹3,311 ₹5,995 44% off CROCS ",
-      "price": 3311,
-      "url": "https://www.flipkart.com/crocs-bayaband-unisex-clogs/p/itm58d26a635d08c?pid=SNDFYEZSS8BMMBSQ&lid=LSTSNDFYEZSS8BMMBSQKOQOVJ&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_22&otracker=search&fm=organic&iid=en_yHgURW9orq9HdzzqYYTtCyg_uhW3UuTmGTzogfuUMKEQvmI8hS_ueGQhYZpJmdBmKylnns3pbKb-x47IE5LTfy4mT8Ma1VH0Zv7t75WJxj0l_5aEgdH_sGu21t-ylga2&ppt=None&ppn=None&ssid=d68xj1qqvk0000001796308441410&qH=023f61b40dc02292&ov_redirect=true",
-      "source": "flipkart"
-    },
-    "flipkart:https://www.flipkart.com/crocs-bayaband-unisex-clogs/p/itm92cc3460cd1af": {
-      "title": "CROCS Unisex Bayaband Clogs Sandal ₹3,311 ₹5,995 44% off CROCS Unisex Bayaband Clogs Sandal ₹3,311 ₹5,995 44% off CROCS ",
-      "price": 3311,
-      "url": "https://www.flipkart.com/crocs-bayaband-unisex-clogs/p/itm92cc3460cd1af?pid=SNDFYEZSVPF7YKDU&lid=LSTSNDFYEZSVPF7YKDUXYBNKR&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_23&otracker=search&fm=organic&iid=b09dfea7-0767-46a8-a774-56d475fc0137.SNDFYEZSVPF7YKDU.SEARCH&ppt=None&ppn=None&ssid=d68xj1qqvk0000001796308441410&qH=023f61b40dc02292&ov_redirect=true",
-      "source": "flipkart"
-    },
-    "flipkart:https://www.flipkart.com/crocs-bayaband-unisex-clogs/p/itm45b9c1cf73af0": {
-      "title": "CROCS Unisex Bayaband Clogs Sandal ₹3,311 ₹5,995 44% off CROCS Unisex Bayaband Clogs Sandal ₹3,311 ₹5,995 44% off CROCS ",
-      "price": 3311,
-      "url": "https://www.flipkart.com/crocs-bayaband-unisex-clogs/p/itm45b9c1cf73af0?pid=SNDG978FZHKA49H8&lid=LSTSNDG978FZHKA49H8SYMGMT&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_24&otracker=search&fm=organic&iid=b09dfea7-0767-46a8-a774-56d475fc0137.SNDG978FZHKA49H8.SEARCH&ppt=None&ppn=None&ssid=d68xj1qqvk0000001796308441410&qH=023f61b40dc02292&ov_redirect=true",
+    "flipkart:https://www.flipkart.com/crocs-unisex-bayaband-flip-flops/p/itm6e5985ac62659": {
+      "title": "CROCS Unisex Bayaband Clogs Sandal ₹2,157 ₹5,995 64% off Value 365 CROCS Bayaband Unisex Flip Flops ₹1,359 ₹2,995 54% of",
+      "price": 2157,
+      "url": "https://www.flipkart.com/crocs-unisex-bayaband-flip-flops/p/itm6e5985ac62659?pid=SFFF3K7D3XMZX7KC&lid=LSTSFFF3K7D3XMZX7KCSA3700&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_14&otracker=search&fm=organic&iid=4afa0aba-da45-43be-a629-fd5e555a0e61.SFFF3K7D3XMZX7KC.SEARCH&ppt=None&ppn=None&ssid=hd3w7igp400000001796389558266&qH=023f61b40dc02292&ov_redirect=true",
       "source": "flipkart"
     },
     "flipkart:https://www.flipkart.com/crocs-unisex-clogs/p/itm7396113fdbaf5": {
-      "title": "CROCS Unisex Clogs Sandal ₹3,057 ₹5,995 49% off Value 365 CROCS Unisex Clogs Sandal ₹3,132 ₹5,995 47% off Value 365 CROC",
-      "price": 3057,
-      "url": "https://www.flipkart.com/crocs-unisex-clogs/p/itm7396113fdbaf5?pid=SNDHGKGVYZKMCQDG&lid=LSTSNDHGKGVYZKMCQDGQQQVVC&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_25&otracker=search&fm=organic&iid=b09dfea7-0767-46a8-a774-56d475fc0137.SNDHGKGVYZKMCQDG.SEARCH&ppt=None&ppn=None&ssid=d68xj1qqvk0000001796308441410&qH=023f61b40dc02292&ov_redirect=true",
+      "title": "CROCS Unisex Bayaband Clogs Sandal ₹2,157 ₹5,995 64% off Value 365 CROCS Bayaband Unisex Flip Flops ₹1,359 ₹2,995 54% of",
+      "price": 2157,
+      "url": "https://www.flipkart.com/crocs-unisex-clogs/p/itm7396113fdbaf5?pid=SNDHGKGV6PSENGJ4&lid=LSTSNDHGKGV6PSENGJ4CRJ6UD&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_15&otracker=search&fm=organic&iid=4afa0aba-da45-43be-a629-fd5e555a0e61.SNDHGKGV6PSENGJ4.SEARCH&ppt=None&ppn=None&ssid=hd3w7igp400000001796389558266&qH=023f61b40dc02292&ov_redirect=true",
       "source": "flipkart"
     },
-    "flipkart:https://www.flipkart.com/crocs-unisex-clogs/p/itmf8265bc79abf6": {
-      "title": "CROCS Unisex Clogs Sandal ₹3,057 ₹5,995 49% off Value 365 CROCS Unisex Clogs Sandal ₹3,132 ₹5,995 47% off Value 365 CROC",
-      "price": 3057,
-      "url": "https://www.flipkart.com/crocs-unisex-clogs/p/itmf8265bc79abf6?pid=SNDHGAAKWDUZHZHY&lid=LSTSNDHGAAKWDUZHZHYHS9K7X&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_26&otracker=search&fm=organic&iid=b09dfea7-0767-46a8-a774-56d475fc0137.SNDHGAAKWDUZHZHY.SEARCH&ppt=None&ppn=None&ssid=d68xj1qqvk0000001796308441410&qH=023f61b40dc02292&ov_redirect=true",
+    "flipkart:https://www.flipkart.com/crocs-unisex-bayaband-slide-slides/p/itmb3796caa170d6": {
+      "title": "CROCS Unisex Bayaband Clogs Sandal ₹2,157 ₹5,995 64% off Value 365 CROCS Bayaband Unisex Flip Flops ₹1,359 ₹2,995 54% of",
+      "price": 2157,
+      "url": "https://www.flipkart.com/crocs-unisex-bayaband-slide-slides/p/itmb3796caa170d6?pid=SFFG54K66PCW9PF7&lid=LSTSFFG54K66PCW9PF7TQSFAF&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_16&otracker=search&fm=organic&iid=4afa0aba-da45-43be-a629-fd5e555a0e61.SFFG54K66PCW9PF7.SEARCH&ppt=None&ppn=None&ssid=hd3w7igp400000001796389558266&qH=023f61b40dc02292&ov_redirect=true",
       "source": "flipkart"
     },
-    "flipkart:https://www.flipkart.com/crocs-mellow-recovery-unisex-clogs/p/itm36c4de2e4a01d": {
-      "title": "CROCS Unisex Clogs Sandal ₹3,057 ₹5,995 49% off Value 365 CROCS Unisex Clogs Sandal ₹3,132 ₹5,995 47% off Value 365 CROC",
-      "price": 3057,
-      "url": "https://www.flipkart.com/crocs-mellow-recovery-unisex-clogs/p/itm36c4de2e4a01d?pid=SNDGX8HP3GBYCHQG&lid=LSTSNDGX8HP3GBYCHQGJNXNJ0&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_27&otracker=search&fm=organic&iid=en_yHgURW9orq9HdzzqYYTtCyg_uhW3UuTmGTzogfuUMKFbmieYCdogC5_MU4XeRh3F-UAFetFkphsU9SdvsiEDlXNLtDInaf8jPAy4uxkmXcAl_5aEgdH_sGu21t-ylga2&ppt=None&ppn=None&ssid=d68xj1qqvk0000001796308441410&qH=023f61b40dc02292&ov_redirect=true",
+    "flipkart:https://www.flipkart.com/crocs-off-grid-unisex-clogs/p/itm8c712e03db9fd": {
+      "title": "CROCS Unisex Off Grid Clogs Sandal ₹1,977 ₹5,495 64% off Hot Deal CROCS Unisex Baya Clogs Sandal ₹2,197 ₹4,995 56% off V",
+      "price": 1977,
+      "url": "https://www.flipkart.com/crocs-off-grid-unisex-clogs/p/itm8c712e03db9fd?pid=SNDHFHU3XXCFGMGS&lid=LSTSNDHFHU3XXCFGMGSSWIDPI&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_17&otracker=search&fm=organic&iid=en_IF9MsmxbmyW3SWQ9Fa8D8o0Ex8kbPhvmCqrGKjBHU15FKPJPrrMqwBqDBm4qDBxHTIleuzZIhxjm8aCno6Lp7UvN1bo0p3GjwIQyOKvQ3WLlYM2W65PHAzT7CxPoenja&ppt=None&ppn=None&ssid=hd3w7igp400000001796389558266&qH=023f61b40dc02292&ov_redirect=true",
       "source": "flipkart"
     },
-    "flipkart:https://www.flipkart.com/crocs-unisex-flip-flops/p/itm249e958c2e15f": {
-      "title": "CROCS Unisex Flip Flops ₹805 ₹1,695 52% off CROCS Unisex Baya Clogs Sandal ₹2,759 ₹3,497 21% off Value 365 CROCS Unisex ",
-      "price": 805,
-      "url": "https://www.flipkart.com/crocs-unisex-flip-flops/p/itm249e958c2e15f?pid=SFFHGA9HHJHPBPAD&lid=LSTSFFHGA9HHJHPBPADUHSIHH&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_29&otracker=search&fm=organic&iid=b09dfea7-0767-46a8-a774-56d475fc0137.SFFHGA9HHJHPBPAD.SEARCH&ppt=None&ppn=None&ssid=d68xj1qqvk0000001796308441410&qH=023f61b40dc02292&ov_redirect=true",
-      "source": "flipkart"
-    },
-    "flipkart:https://www.flipkart.com/crocs-baya-unisex-clogs/p/itmee8fa0f30175f": {
-      "title": "CROCS Unisex Flip Flops ₹805 ₹1,695 52% off CROCS Unisex Baya Clogs Sandal ₹2,759 ₹3,497 21% off Value 365 CROCS Unisex ",
-      "price": 805,
-      "url": "https://www.flipkart.com/crocs-baya-unisex-clogs/p/itmee8fa0f30175f?pid=SNDGPDTVWRHFKF8V&lid=LSTSNDGPDTVWRHFKF8VZ9XFZX&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_30&otracker=search&fm=organic&iid=b09dfea7-0767-46a8-a774-56d475fc0137.SNDGPDTVWRHFKF8V.SEARCH&ppt=None&ppn=None&ssid=d68xj1qqvk0000001796308441410&qH=023f61b40dc02292&ov_redirect=true",
-      "source": "flipkart"
-    },
-    "flipkart:https://www.flipkart.com/crocs-baya-unisex-clogs/p/itmb0992287f64f6": {
-      "title": "CROCS Unisex Flip Flops ₹805 ₹1,695 52% off CROCS Unisex Baya Clogs Sandal ₹2,759 ₹3,497 21% off Value 365 CROCS Unisex ",
-      "price": 805,
-      "url": "https://www.flipkart.com/crocs-baya-unisex-clogs/p/itmb0992287f64f6?pid=SNDENG9DSSZZJJC7&lid=LSTSNDENG9DSSZZJJC7Z4RIFS&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_31&otracker=search&fm=organic&iid=en_yHgURW9orq9HdzzqYYTtCyg_uhW3UuTmGTzogfuUMKF9ugSso77qpr5TBC1NmdfusgWZPiYNFKMz7YNSG28jMBC_8yayE1GjsKfxgXbJMu4l_5aEgdH_sGu21t-ylga2&ppt=None&ppn=None&ssid=d68xj1qqvk0000001796308441410&qH=023f61b40dc02292&ov_redirect=true",
-      "source": "flipkart"
-    },
-    "flipkart:https://www.flipkart.com/crocs-women-clogs/p/itm3f2b4f504f7ee": {
-      "title": "CROCS Unisex Flip Flops ₹805 ₹1,695 52% off CROCS Unisex Baya Clogs Sandal ₹2,759 ₹3,497 21% off Value 365 CROCS Unisex ",
-      "price": 805,
-      "url": "https://www.flipkart.com/crocs-women-clogs/p/itm3f2b4f504f7ee?pid=SNDHP3YXCGADTAUH&lid=LSTSNDHP3YXCGADTAUHWD8IJV&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_32&otracker=search&fm=organic&iid=en_yHgURW9orq9HdzzqYYTtCyg_uhW3UuTmGTzogfuUMKFhGUWCtvS0i2TNboGmBcR2_3XnZ85ztP7UMBS3lmC2otqNSeR9c9Mlcpq8thFn5ngl_5aEgdH_sGu21t-ylga2&ppt=None&ppn=None&ssid=d68xj1qqvk0000001796308441410&qH=023f61b40dc02292&ov_redirect=true",
+    "flipkart:https://www.flipkart.com/crocs-baya-unisex-clogs/p/itmfbtz6gszsmsha": {
+      "title": "CROCS Unisex Off Grid Clogs Sandal ₹1,977 ₹5,495 64% off Hot Deal CROCS Unisex Baya Clogs Sandal ₹2,197 ₹4,995 56% off V",
+      "price": 1977,
+      "url": "https://www.flipkart.com/crocs-baya-unisex-clogs/p/itmfbtz6gszsmsha?pid=SNDEAVE2KVHTMHER&lid=LSTSNDEAVE2KVHTMHER71ZUUA&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_18&otracker=search&fm=organic&iid=en_IF9MsmxbmyW3SWQ9Fa8D8o0Ex8kbPhvmCqrGKjBHU15U6xdJny4qqrB3kTACa3n351UUCrSS6pskcrNoS_W8bpDWGQ-DYCtdWOfE6LN7xFPlYM2W65PHAzT7CxPoenja&ppt=None&ppn=None&ssid=hd3w7igp400000001796389558266&qH=023f61b40dc02292&ov_redirect=true",
       "source": "flipkart"
     },
     "flipkart:https://www.flipkart.com/crocs-bayaband-unisex-clogs/p/itmfgpmtwf4uznzh": {
-      "title": "CROCS Unisex Bayaband Clogs Sandal ₹3,311 ₹5,995 44% off CROCS Unisex Slides ₹1,509 ₹2,195 31% off CROCS Unisex Off Grid",
-      "price": 3311,
-      "url": "https://www.flipkart.com/crocs-bayaband-unisex-clogs/p/itmfgpmtwf4uznzh?pid=SNDFYEZSCDXHEJX6&lid=LSTSNDFYEZSCDXHEJX6JXMYF3&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_33&otracker=search&fm=organic&iid=b09dfea7-0767-46a8-a774-56d475fc0137.SNDFYEZSCDXHEJX6.SEARCH&ppt=None&ppn=None&ssid=d68xj1qqvk0000001796308441410&qH=023f61b40dc02292&ov_redirect=true",
+      "title": "CROCS Unisex Off Grid Clogs Sandal ₹1,977 ₹5,495 64% off Hot Deal CROCS Unisex Baya Clogs Sandal ₹2,197 ₹4,995 56% off V",
+      "price": 1977,
+      "url": "https://www.flipkart.com/crocs-bayaband-unisex-clogs/p/itmfgpmtwf4uznzh?pid=SNDFYEZSCDXHEJX6&lid=LSTSNDFYEZSCDXHEJX6JXMYF3&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_19&otracker=search&fm=organic&iid=4afa0aba-da45-43be-a629-fd5e555a0e61.SNDFYEZSCDXHEJX6.SEARCH&ppt=None&ppn=None&ssid=hd3w7igp400000001796389558266&qH=023f61b40dc02292&ov_redirect=true",
       "source": "flipkart"
     },
     "flipkart:https://www.flipkart.com/crocs-unisex-slides/p/itm6ab5032e594cc": {
-      "title": "CROCS Unisex Bayaband Clogs Sandal ₹3,311 ₹5,995 44% off CROCS Unisex Slides ₹1,509 ₹2,195 31% off CROCS Unisex Off Grid",
-      "price": 3311,
-      "url": "https://www.flipkart.com/crocs-unisex-slides/p/itm6ab5032e594cc?pid=SFFHFGBFSZBYKEDS&lid=LSTSFFHFGBFSZBYKEDSGKDSBM&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_34&otracker=search&fm=organic&iid=b09dfea7-0767-46a8-a774-56d475fc0137.SFFHFGBFSZBYKEDS.SEARCH&ppt=None&ppn=None&ssid=d68xj1qqvk0000001796308441410&qH=023f61b40dc02292&ov_redirect=true",
+      "title": "CROCS Unisex Off Grid Clogs Sandal ₹1,977 ₹5,495 64% off Hot Deal CROCS Unisex Baya Clogs Sandal ₹2,197 ₹4,995 56% off V",
+      "price": 1977,
+      "url": "https://www.flipkart.com/crocs-unisex-slides/p/itm6ab5032e594cc?pid=SFFHFGBFSZBYKEDS&lid=LSTSFFHFGBFSZBYKEDSGKDSBM&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_20&otracker=search&fm=organic&iid=4afa0aba-da45-43be-a629-fd5e555a0e61.SFFHFGBFSZBYKEDS.SEARCH&ppt=None&ppn=None&ssid=hd3w7igp400000001796389558266&qH=023f61b40dc02292&ov_redirect=true",
       "source": "flipkart"
     },
-    "flipkart:https://www.flipkart.com/crocs-off-grid-unisex-clogs/p/itm3cd96a848375f": {
-      "title": "CROCS Unisex Bayaband Clogs Sandal ₹3,311 ₹5,995 44% off CROCS Unisex Slides ₹1,509 ₹2,195 31% off CROCS Unisex Off Grid",
-      "price": 3311,
-      "url": "https://www.flipkart.com/crocs-off-grid-unisex-clogs/p/itm3cd96a848375f?pid=SNDGX8HPJ6KYHWTR&lid=LSTSNDGX8HPJ6KYHWTRUPIDHA&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_35&otracker=search&fm=organic&iid=b09dfea7-0767-46a8-a774-56d475fc0137.SNDGX8HPJ6KYHWTR.SEARCH&ppt=None&ppn=None&ssid=d68xj1qqvk0000001796308441410&qH=023f61b40dc02292&ov_redirect=true",
+    "flipkart:https://www.flipkart.com/crocs-boys-girls-slip-on-clogs/p/itma0e1fc14d796e": {
+      "title": "CROCS Slip-on Clogs For Boys & Girls ₹2,562 ₹4,495 43% off CROCS Sling Back Clogs For Boys & Girls ₹1,659 ₹3,995 58% off",
+      "price": 2562,
+      "url": "https://www.flipkart.com/crocs-boys-girls-slip-on-clogs/p/itma0e1fc14d796e?pid=KSAHFHS4C5EKBPP4&lid=LSTKSAHFHS4C5EKBPP4N5VG2U&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_21&otracker=search&fm=organic&iid=en_IF9MsmxbmyW3SWQ9Fa8D8o0Ex8kbPhvmCqrGKjBHU15EDd7xWjjRTLE5FWzLNDNRMKL2uNspm9oUwVYcuT9zbkct5VSbdaIxDc8aiSZffKXlYM2W65PHAzT7CxPoenja&ppt=None&ppn=None&ssid=hd3w7igp400000001796389558266&qH=023f61b40dc02292&ov_redirect=true",
       "source": "flipkart"
     },
-    "flipkart:https://www.flipkart.com/crocs-offroad-sport-clog-unisex-clogs/p/itmf1d2e451e0653": {
-      "title": "CROCS Unisex Bayaband Clogs Sandal ₹3,311 ₹5,995 44% off CROCS Unisex Slides ₹1,509 ₹2,195 31% off CROCS Unisex Off Grid",
-      "price": 3311,
-      "url": "https://www.flipkart.com/crocs-offroad-sport-clog-unisex-clogs/p/itmf1d2e451e0653?pid=SNDFUDTDSZAZXVZU&lid=LSTSNDFUDTDSZAZXVZUSTR7OH&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_36&otracker=search&fm=organic&iid=b09dfea7-0767-46a8-a774-56d475fc0137.SNDFUDTDSZAZXVZU.SEARCH&ppt=None&ppn=None&ssid=d68xj1qqvk0000001796308441410&qH=023f61b40dc02292&ov_redirect=true",
+    "flipkart:https://www.flipkart.com/crocs-boys-girls-sling-back-clogs/p/itmd28041fa762b8": {
+      "title": "CROCS Slip-on Clogs For Boys & Girls ₹2,562 ₹4,495 43% off CROCS Sling Back Clogs For Boys & Girls ₹1,659 ₹3,995 58% off",
+      "price": 2562,
+      "url": "https://www.flipkart.com/crocs-boys-girls-sling-back-clogs/p/itmd28041fa762b8?pid=KSAG976GHVUJAXEX&lid=LSTKSAG976GHVUJAXEXQJKIIC&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_22&otracker=search&fm=organic&iid=en_IF9MsmxbmyW3SWQ9Fa8D8o0Ex8kbPhvmCqrGKjBHU16aFguoMLE64d8vb5KLhAwj9yArE-sMPEVoghErylpz-tEe4w_h1vriXZF_65631qflYM2W65PHAzT7CxPoenja&ppt=None&ppn=None&ssid=hd3w7igp400000001796389558266&qH=023f61b40dc02292&ov_redirect=true",
       "source": "flipkart"
     },
-    "flipkart:https://www.flipkart.com/crocs-unisex-clogs/p/itm7cf93b2130daa": {
-      "title": "CROCS Unisex Clogs Sandal ₹7,495 CROCS Unisex Classic Clogs Sandal ₹4,495 CROCS Unisex Bayaband Clogs Sandal ₹3,311 ₹5,9",
-      "price": 7495,
-      "url": "https://www.flipkart.com/crocs-unisex-clogs/p/itm7cf93b2130daa?pid=SNDHAH6UFAPFZJEA&lid=LSTSNDHAH6UFAPFZJEALJZYU3&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_37&otracker=search&fm=organic&iid=en_yHgURW9orq9HdzzqYYTtCyg_uhW3UuTmGTzogfuUMKHXeMadUDl4hWPYvPdcsYQrF-4Lb7Z6H3ZU3OixKjIjc09CAigSwkFC7gM0G8WFtn0l_5aEgdH_sGu21t-ylga2&ppt=None&ppn=None&ssid=d68xj1qqvk0000001796308441410&qH=023f61b40dc02292&ov_redirect=true",
+    "flipkart:https://www.flipkart.com/crocs-unisex-bayaband-slides/p/itm29a3f59e9267e": {
+      "title": "CROCS Slip-on Clogs For Boys & Girls ₹2,562 ₹4,495 43% off CROCS Sling Back Clogs For Boys & Girls ₹1,659 ₹3,995 58% off",
+      "price": 2562,
+      "url": "https://www.flipkart.com/crocs-unisex-bayaband-slides/p/itm29a3f59e9267e?pid=SFFF3K7DWHSQQCAN&lid=LSTSFFF3K7DWHSQQCANVJTIYE&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_23&otracker=search&fm=organic&iid=4afa0aba-da45-43be-a629-fd5e555a0e61.SFFF3K7DWHSQQCAN.SEARCH&ppt=None&ppn=None&ssid=hd3w7igp400000001796389558266&qH=023f61b40dc02292&ov_redirect=true",
       "source": "flipkart"
     },
-    "flipkart:https://www.flipkart.com/crocs-classic-unisex-clogs/p/itmf9zdfpq3updyn": {
-      "title": "CROCS Unisex Clogs Sandal ₹7,495 CROCS Unisex Classic Clogs Sandal ₹4,495 CROCS Unisex Bayaband Clogs Sandal ₹3,311 ₹5,9",
-      "price": 7495,
-      "url": "https://www.flipkart.com/crocs-classic-unisex-clogs/p/itmf9zdfpq3updyn?pid=SNDEBYX5XBVBJTFM&lid=LSTSNDEBYX5XBVBJTFM6HYKQR&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_38&otracker=search&fm=organic&iid=en_yHgURW9orq9HdzzqYYTtCyg_uhW3UuTmGTzogfuUMKEx0lp0bSxfFXm46nvIf1hkSKnM-ES4zyIUEK0vLvPds5ukft4uTp8XDXtebGIoM9wl_5aEgdH_sGu21t-ylga2&ppt=None&ppn=None&ssid=d68xj1qqvk0000001796308441410&qH=023f61b40dc02292&ov_redirect=true",
+    "flipkart:https://www.flipkart.com/crocs-mellow-recovery-unisex-clogs/p/itmf8265bc79abf6": {
+      "title": "CROCS Slip-on Clogs For Boys & Girls ₹2,562 ₹4,495 43% off CROCS Sling Back Clogs For Boys & Girls ₹1,659 ₹3,995 58% off",
+      "price": 2562,
+      "url": "https://www.flipkart.com/crocs-mellow-recovery-unisex-clogs/p/itmf8265bc79abf6?pid=SNDGPE8YYBEZE63C&lid=LSTSNDGPE8YYBEZE63CSQO0AF&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_24&otracker=search&fm=organic&iid=4afa0aba-da45-43be-a629-fd5e555a0e61.SNDGPE8YYBEZE63C.SEARCH&ppt=None&ppn=None&ssid=hd3w7igp400000001796389558266&qH=023f61b40dc02292&ov_redirect=true",
+      "source": "flipkart"
+    },
+    "flipkart:https://www.flipkart.com/crocs-bayaband-unisex-clogs/p/itm92cc3460cd1af": {
+      "title": "CROCS Unisex Bayaband Clogs Sandal ₹2,157 ₹5,995 64% off Value 365 CROCS Unisex Baya Clogs Sandal ₹2,597 ₹3,497 25% off ",
+      "price": 2157,
+      "url": "https://www.flipkart.com/crocs-bayaband-unisex-clogs/p/itm92cc3460cd1af?pid=SNDFYEZSYU4MSYTR&lid=LSTSNDFYEZSYU4MSYTRX1WUQX&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_25&otracker=search&fm=organic&iid=4afa0aba-da45-43be-a629-fd5e555a0e61.SNDFYEZSYU4MSYTR.SEARCH&ppt=None&ppn=None&ssid=hd3w7igp400000001796389558266&qH=023f61b40dc02292&ov_redirect=true",
+      "source": "flipkart"
+    },
+    "flipkart:https://www.flipkart.com/crocs-baya-unisex-clogs/p/itmee8fa0f30175f": {
+      "title": "CROCS Unisex Bayaband Clogs Sandal ₹2,157 ₹5,995 64% off Value 365 CROCS Unisex Baya Clogs Sandal ₹2,597 ₹3,497 25% off ",
+      "price": 2157,
+      "url": "https://www.flipkart.com/crocs-baya-unisex-clogs/p/itmee8fa0f30175f?pid=SNDGPDTVWRHFKF8V&lid=LSTSNDGPDTVWRHFKF8VZ9XFZX&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_26&otracker=search&fm=organic&iid=4afa0aba-da45-43be-a629-fd5e555a0e61.SNDGPDTVWRHFKF8V.SEARCH&ppt=None&ppn=None&ssid=hd3w7igp400000001796389558266&qH=023f61b40dc02292&ov_redirect=true",
+      "source": "flipkart"
+    },
+    "flipkart:https://www.flipkart.com/crocs-mellow-recovery-unisex-clogs/p/itm36c4de2e4a01d": {
+      "title": "CROCS Unisex Bayaband Clogs Sandal ₹2,157 ₹5,995 64% off Value 365 CROCS Unisex Baya Clogs Sandal ₹2,597 ₹3,497 25% off ",
+      "price": 2157,
+      "url": "https://www.flipkart.com/crocs-mellow-recovery-unisex-clogs/p/itm36c4de2e4a01d?pid=SNDGX8HPCUZEQUJG&lid=LSTSNDGX8HPCUZEQUJGACRMKE&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_27&otracker=search&fm=organic&iid=en_IF9MsmxbmyW3SWQ9Fa8D8o0Ex8kbPhvmCqrGKjBHU16d-MtzS6qGr6Ek91LrDjUf0H_HkRp_zKXGeryaN6lv1wDRXSNpoyhHA2zFZN8cRe3lYM2W65PHAzT7CxPoenja&ppt=None&ppn=None&ssid=hd3w7igp400000001796389558266&qH=023f61b40dc02292&ov_redirect=true",
+      "source": "flipkart"
+    },
+    "flipkart:https://www.flipkart.com/crocs-boys-girls-sling-back-clogs/p/itm32271c25a8de3": {
+      "title": "CROCS Unisex Bayaband Clogs Sandal ₹2,157 ₹5,995 64% off Value 365 CROCS Unisex Baya Clogs Sandal ₹2,597 ₹3,497 25% off ",
+      "price": 2157,
+      "url": "https://www.flipkart.com/crocs-boys-girls-sling-back-clogs/p/itm32271c25a8de3?pid=KSAGCPWGYJPVBPB2&lid=LSTKSAGCPWGYJPVBPB2AC8SVP&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_28&otracker=search&fm=organic&iid=en_IF9MsmxbmyW3SWQ9Fa8D8o0Ex8kbPhvmCqrGKjBHU15RjN5nNGwiBD1-kiOGRq7xBh70AQKULI_CrSxe4OcjxGbIvxUa6WxxRiinhUHWalrlYM2W65PHAzT7CxPoenja&ppt=None&ppn=None&ssid=hd3w7igp400000001796389558266&qH=023f61b40dc02292&ov_redirect=true",
       "source": "flipkart"
     },
     "flipkart:https://www.flipkart.com/crocs-bayaband-unisex-clogs/p/itmf9zdexxjdjz7z": {
-      "title": "CROCS Unisex Clogs Sandal ₹7,495 CROCS Unisex Classic Clogs Sandal ₹4,495 CROCS Unisex Bayaband Clogs Sandal ₹3,311 ₹5,9",
-      "price": 7495,
-      "url": "https://www.flipkart.com/crocs-bayaband-unisex-clogs/p/itmf9zdexxjdjz7z?pid=SNDGFF5U4ZFBTRAQ&lid=LSTSNDGFF5U4ZFBTRAQZNMUAQ&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_39&otracker=search&fm=organic&iid=b09dfea7-0767-46a8-a774-56d475fc0137.SNDGFF5U4ZFBTRAQ.SEARCH&ppt=None&ppn=None&ssid=d68xj1qqvk0000001796308441410&qH=023f61b40dc02292&ov_redirect=true",
+      "title": "CROCS Unisex Bayaband Clogs Sandal ₹2,397 ₹5,995 60% off Hot Deal CROCS Unisex Off Grid Clogs Sandal ₹1,977 ₹5,495 64% o",
+      "price": 2397,
+      "url": "https://www.flipkart.com/crocs-bayaband-unisex-clogs/p/itmf9zdexxjdjz7z?pid=SNDGFF5U4ZFBTRAQ&lid=LSTSNDGFF5U4ZFBTRAQZNMUAQ&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_29&otracker=search&fm=organic&iid=4afa0aba-da45-43be-a629-fd5e555a0e61.SNDGFF5U4ZFBTRAQ.SEARCH&ppt=None&ppn=None&ssid=hd3w7igp400000001796389558266&qH=023f61b40dc02292&ov_redirect=true",
+      "source": "flipkart"
+    },
+    "flipkart:https://www.flipkart.com/crocs-off-grid-unisex-clogs/p/itm3cd96a848375f": {
+      "title": "CROCS Unisex Bayaband Clogs Sandal ₹2,397 ₹5,995 60% off Hot Deal CROCS Unisex Off Grid Clogs Sandal ₹1,977 ₹5,495 64% o",
+      "price": 2397,
+      "url": "https://www.flipkart.com/crocs-off-grid-unisex-clogs/p/itm3cd96a848375f?pid=SNDGX8HPJ6KYHWTR&lid=LSTSNDGX8HPJ6KYHWTRUPIDHA&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_30&otracker=search&fm=organic&iid=4afa0aba-da45-43be-a629-fd5e555a0e61.SNDGX8HPJ6KYHWTR.SEARCH&ppt=None&ppn=None&ssid=hd3w7igp400000001796389558266&qH=023f61b40dc02292&ov_redirect=true",
+      "source": "flipkart"
+    },
+    "flipkart:https://www.flipkart.com/crocs-boys-girls-sling-back-clogs/p/itm2caa7b56be0a8": {
+      "title": "CROCS Unisex Bayaband Clogs Sandal ₹2,397 ₹5,995 60% off Hot Deal CROCS Unisex Off Grid Clogs Sandal ₹1,977 ₹5,495 64% o",
+      "price": 2397,
+      "url": "https://www.flipkart.com/crocs-boys-girls-sling-back-clogs/p/itm2caa7b56be0a8?pid=KSAGHTPUCUUG35ZD&lid=LSTKSAGHTPUCUUG35ZDWN5G8K&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_31&otracker=search&fm=organic&iid=en_IF9MsmxbmyW3SWQ9Fa8D8o0Ex8kbPhvmCqrGKjBHU15v8p9Der6oGT74au5iQz2w9mgxh0RObt2QUGOQ2vsTolkG8mRnph8B734HQgZrbqrlYM2W65PHAzT7CxPoenja&ppt=None&ppn=None&ssid=hd3w7igp400000001796389558266&qH=023f61b40dc02292&ov_redirect=true",
+      "source": "flipkart"
+    },
+    "flipkart:https://www.flipkart.com/crocs-women-clogs/p/itmd1e501a45ce9d": {
+      "title": "CROCS Unisex Bayaband Clogs Sandal ₹2,397 ₹5,995 60% off Hot Deal CROCS Unisex Off Grid Clogs Sandal ₹1,977 ₹5,495 64% o",
+      "price": 2397,
+      "url": "https://www.flipkart.com/crocs-women-clogs/p/itmd1e501a45ce9d?pid=SNDHP2RQXCBGFEJH&lid=LSTSNDHP2RQXCBGFEJHFW2ZA3&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_32&otracker=search&fm=organic&iid=en_IF9MsmxbmyW3SWQ9Fa8D8o0Ex8kbPhvmCqrGKjBHU15sXvE5crAdzpPIkpOfR8f6kVe5cggp0nI4aZkStRbk1RjWpIW4uelAhrHsAdMRpEblYM2W65PHAzT7CxPoenja&ppt=None&ppn=None&ssid=hd3w7igp400000001796389558266&qH=023f61b40dc02292&ov_redirect=true",
+      "source": "flipkart"
+    },
+    "flipkart:https://www.flipkart.com/crocs-unisex-flip-flops/p/itm249e958c2e15f": {
+      "title": "CROCS Unisex Flip Flops ₹684 ₹1,695 59% off Hot Deal CROCS Unisex Bayaband Clogs Sandal ₹2,397 ₹5,995 60% off Hot Deal C",
+      "price": 684,
+      "url": "https://www.flipkart.com/crocs-unisex-flip-flops/p/itm249e958c2e15f?pid=SFFHGA9HHJHPBPAD&lid=LSTSFFHGA9HHJHPBPADUHSIHH&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_33&otracker=search&fm=organic&iid=4afa0aba-da45-43be-a629-fd5e555a0e61.SFFHGA9HHJHPBPAD.SEARCH&ppt=None&ppn=None&ssid=hd3w7igp400000001796389558266&qH=023f61b40dc02292&ov_redirect=true",
+      "source": "flipkart"
+    },
+    "flipkart:https://www.flipkart.com/crocs-bayaband-unisex-clogs/p/itm58d26a635d08c": {
+      "title": "CROCS Unisex Flip Flops ₹684 ₹1,695 59% off Hot Deal CROCS Unisex Bayaband Clogs Sandal ₹2,397 ₹5,995 60% off Hot Deal C",
+      "price": 684,
+      "url": "https://www.flipkart.com/crocs-bayaband-unisex-clogs/p/itm58d26a635d08c?pid=SNDFYEZSYMUFH3HA&lid=LSTSNDFYEZSYMUFH3HABM9XUL&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_34&otracker=search&fm=organic&iid=4afa0aba-da45-43be-a629-fd5e555a0e61.SNDFYEZSYMUFH3HA.SEARCH&ppt=None&ppn=None&ssid=hd3w7igp400000001796389558266&qH=023f61b40dc02292&ov_redirect=true",
       "source": "flipkart"
     },
     "flipkart:https://www.flipkart.com/crocs-bayaband-unisex-clogs/p/itmda28d8f5f39f4": {
-      "title": "CROCS Unisex Clogs Sandal ₹7,495 CROCS Unisex Classic Clogs Sandal ₹4,495 CROCS Unisex Bayaband Clogs Sandal ₹3,311 ₹5,9",
-      "price": 7495,
-      "url": "https://www.flipkart.com/crocs-bayaband-unisex-clogs/p/itmda28d8f5f39f4?pid=SNDHFHVME4W7ZR6U&lid=LSTSNDHFHVME4W7ZR6U1ZRZXQ&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_40&otracker=search&fm=organic&iid=b09dfea7-0767-46a8-a774-56d475fc0137.SNDHFHVME4W7ZR6U.SEARCH&ppt=None&ppn=None&ssid=d68xj1qqvk0000001796308441410&qH=023f61b40dc02292&ov_redirect=true",
+      "title": "CROCS Unisex Flip Flops ₹684 ₹1,695 59% off Hot Deal CROCS Unisex Bayaband Clogs Sandal ₹2,397 ₹5,995 60% off Hot Deal C",
+      "price": 684,
+      "url": "https://www.flipkart.com/crocs-bayaband-unisex-clogs/p/itmda28d8f5f39f4?pid=SNDHFHVME4W7ZR6U&lid=LSTSNDHFHVME4W7ZR6U1ZRZXQ&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_35&otracker=search&fm=organic&iid=4afa0aba-da45-43be-a629-fd5e555a0e61.SNDHFHVME4W7ZR6U.SEARCH&ppt=None&ppn=None&ssid=hd3w7igp400000001796389558266&qH=023f61b40dc02292&ov_redirect=true",
+      "source": "flipkart"
+    },
+    "flipkart:https://www.flipkart.com/crocs-unisex-baya-ii-slides/p/itme963d6b77e390": {
+      "title": "CROCS Unisex Flip Flops ₹684 ₹1,695 59% off Hot Deal CROCS Unisex Bayaband Clogs Sandal ₹2,397 ₹5,995 60% off Hot Deal C",
+      "price": 684,
+      "url": "https://www.flipkart.com/crocs-unisex-baya-ii-slides/p/itme963d6b77e390?pid=SFFGHTNK6TXXTZBE&lid=LSTSFFGHTNK6TXXTZBEFSA6VU&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_36&otracker=search&fm=organic&iid=4afa0aba-da45-43be-a629-fd5e555a0e61.SFFGHTNK6TXXTZBE.SEARCH&ppt=None&ppn=None&ssid=hd3w7igp400000001796389558266&qH=023f61b40dc02292&ov_redirect=true",
+      "source": "flipkart"
+    },
+    "flipkart:https://www.flipkart.com/crocs-boys-girls-sling-back-clogs/p/itm55369db5e1846": {
+      "title": "CROCS Unisex Bayaband Clogs Sandal ₹2,157 ₹5,995 64% off Hot Deal CROCS Sling Back Clogs For Boys & Girls ₹1,685 ₹4,495 ",
+      "price": 2157,
+      "url": "https://www.flipkart.com/crocs-boys-girls-sling-back-clogs/p/itm55369db5e1846?pid=KSAGKX6ZYA5SWMHZ&lid=LSTKSAGKX6ZYA5SWMHZERUXMZ&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_38&otracker=search&fm=organic&iid=en_IF9MsmxbmyW3SWQ9Fa8D8o0Ex8kbPhvmCqrGKjBHU16iRa9RUWIKqEGCecJ03tLgQulWUQgpeGsBoe-s1-sZkM7KMuXsMkmkuXTtnEmdmXjlYM2W65PHAzT7CxPoenja&ppt=None&ppn=None&ssid=hd3w7igp400000001796389558266&qH=023f61b40dc02292&ov_redirect=true",
+      "source": "flipkart"
+    },
+    "flipkart:https://www.flipkart.com/crocs-swiftwater-mesh-deck-men-clogs/p/itmfegtutq8qzjbr": {
+      "title": "CROCS Unisex Bayaband Clogs Sandal ₹2,157 ₹5,995 64% off Hot Deal CROCS Sling Back Clogs For Boys & Girls ₹1,685 ₹4,495 ",
+      "price": 2157,
+      "url": "https://www.flipkart.com/crocs-swiftwater-mesh-deck-men-clogs/p/itmfegtutq8qzjbr?pid=SNDFX8YAGEHNMYZA&lid=LSTSNDFX8YAGEHNMYZAI7UOXU&marketplace=FLIPKART&q=Crocs&store=osp&srno=s_1_40&otracker=search&fm=organic&iid=4afa0aba-da45-43be-a629-fd5e555a0e61.SNDFX8YAGEHNMYZA.SEARCH&ppt=None&ppn=None&ssid=hd3w7igp400000001796389558266&qH=023f61b40dc02292&ov_redirect=true",
       "source": "flipkart"
     }
   }
